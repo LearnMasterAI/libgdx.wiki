@@ -1,5 +1,4 @@
-Mateusz Bartkowski edited this page on Mar 11, 2018 · 16 revisions
-Modules
+# Modules
 At its core, libgdx consists of six interfaces that provide means to interact with the operating system. Each back-end implements these interfaces.
 
 Application: runs the application and informs an API client about application level events, such as window resizing. Provides logging facilities and querying methods, e.g., memory usage.

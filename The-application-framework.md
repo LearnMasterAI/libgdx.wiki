@@ -1,7 +1,7 @@
 ## Modules
-At its core, libgdx consists of six interfaces that provide means to interact with the operating system. Each back-end implements these interfaces.
+Tại lõi, thư viện libgdx chứa 6 interfaces là phương tiện để tương tác với Hệ Điều Hành. Mỗi back-end (class con) implements các interface này.
 
-Application: runs the application and informs an API client about application level events, such as window resizing. Provides logging facilities and querying methods, e.g., memory usage.
+* **Application:** chạy ứng dụng and informs an API client about application level events, such as window resizing. Provides logging facilities and querying methods, e.g., memory usage.
 Files: exposes the underlying file system(s) of the platform. Provides an abstraction over different types of file locations on top of a custom file handle system (which does not inter-operate with Java's File class).
 Input: informs the API client of user input such as mouse, keyboard, touch or accelerometer events. Both polling and event driven processing are supported.
 Net: provides means to access resources via HTTP/HTTPS in a cross-platform way, as well as create TCP server and client sockets.

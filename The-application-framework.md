@@ -1,4 +1,3 @@
-The application framework
 Mateusz Bartkowski edited this page on Mar 11, 2018 · 16 revisions
 Modules
 At its core, libgdx consists of six interfaces that provide means to interact with the operating system. Each back-end implements these interfaces.
